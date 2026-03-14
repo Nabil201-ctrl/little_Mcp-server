@@ -1,3 +1,6 @@
 fastmcp
 mcp[cli]
 asyncio
+fastapi
+fastapi-mcp
+uvicorn[standard]
